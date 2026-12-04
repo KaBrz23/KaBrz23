@@ -28,7 +28,7 @@
 
 **AWS · 8 certifications**
 
-<a href="https://www.credly.com/users/kauefbraz"><img src="./assets/aws-honeycomb.png" width="420" alt="AWS Certified: Solutions Architect Professional, Machine Learning Engineer Associate, Data Engineer Associate, Solutions Architect Associate, Developer Associate, SysOps Administrator Associate, AI Practitioner, Cloud Practitioner"/></a>
+<a href="https://www.credly.com/users/kauefbraz"><img src="./assets/aws-honeycomb.png" width="280" alt="AWS Certified: Solutions Architect Professional, Machine Learning Engineer Associate, Data Engineer Associate, Solutions Architect Associate, Developer Associate, SysOps Administrator Associate, AI Practitioner, Cloud Practitioner"/></a>
 
 **AI agents · AWS microcredentials** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Datadog · 2 certifications**
 
@@ -46,18 +46,21 @@
 
 <div align="center">
 
-<b>AI</b>&nbsp;&nbsp;
-<img src="./assets/icons/bedrock.svg" width="36" title="Amazon Bedrock" alt="Amazon Bedrock"/>
-<img src="./assets/icons/claude.svg" width="36" title="Claude / Claude Code" alt="Claude"/>
-<img src="./assets/icons/kiro.svg" width="36" title="Kiro" alt="Kiro"/>
-<img src="./assets/icons/mcp.svg" width="36" title="Model Context Protocol" alt="MCP"/>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<b>DevOps</b>&nbsp;&nbsp;
-<img src="./assets/icons/datadog.svg" width="36" title="Datadog" alt="Datadog"/>
-<img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,linux,git&amp;theme=dark" height="36" alt="AWS, Terraform, Docker, GitHub Actions (CI/CD), Linux, Git"/>
+**AI**
 
-<b>Code</b>&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=py,java,react,js,html,css,postman,vscode&amp;theme=dark" height="36" alt="Python, Java, React, JavaScript, HTML, CSS, Postman, VS Code"/>
+<img src="./assets/icons/bedrock.svg" width="48" title="Amazon Bedrock" alt="Amazon Bedrock"/>&nbsp;
+<img src="./assets/icons/claude.svg" width="48" title="Claude / Claude Code" alt="Claude"/>&nbsp;
+<img src="./assets/icons/kiro.svg" width="48" title="Kiro" alt="Kiro"/>&nbsp;
+<img src="./assets/icons/mcp.svg" width="48" title="Model Context Protocol" alt="MCP"/>
+
+**DevOps & observability**
+
+<img src="./assets/icons/datadog.svg" width="48" title="Datadog" alt="Datadog"/>&nbsp;
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,linux,git&amp;theme=dark" height="48" alt="AWS, Terraform, Docker, GitHub Actions (CI/CD), Linux, Git"/>
+
+**Code**
+
+<img src="https://skillicons.dev/icons?i=py,java,react,js,html,css,postman,vscode&amp;theme=dark" height="48" alt="Python, Java, React, JavaScript, HTML, CSS, Postman, VS Code"/>
 
 </div>
 
