@@ -14,7 +14,7 @@
 </div>
 
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" width="28"/> About me
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" height="26" align="absmiddle"/> About me
 
 
 - <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Robot/3D/robot_3d.png" width="18"/> **Day to day:** AI agents and multi-agent systems, AI architecture, prompt engineering, Amazon Bedrock, AWS infrastructure and Datadog observability.
@@ -22,7 +22,7 @@
 - <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Graduation%20cap/3D/graduation_cap_3d.png" width="18"/> **Education:** Computer Networks Technician (SENAI) · Technologist in Systems Development (FIAP) · Postgraduate in Machine Learning Engineering (FIAP) · currently doing an MBA in Cloud Engineering & Architecture (FIAP).
 - <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Globe%20showing%20americas/3D/globe_showing_americas_3d.png" width="18"/> **Languages:** Portuguese (native), English (fluent), Spanish and Italian (learning).
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png" width="28"/> Certifications
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Trophy/3D/trophy_3d.png" height="26" align="absmiddle"/> Certifications
 
 <div align="center">
 
@@ -32,7 +32,7 @@
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" width="28"/> Tech stack
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Laptop/3D/laptop_3d.png" height="26" align="absmiddle"/> Tech stack
 
 <div align="center">
 
@@ -54,7 +54,7 @@
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" width="28"/> GitHub stats
+## <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Bar%20chart/3D/bar_chart_3d.png" height="26" align="absmiddle"/> GitHub stats
 
 <div align="center">
   <img src="./profile/stats.svg" width="48%" alt="GitHub stats"/>
