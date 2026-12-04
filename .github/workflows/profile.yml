@@ -1,0 +1,41 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # 03:00 em São Paulo
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      THEME: bg_color=0d1117&title_color=00bfbf&icon_color=00bfbf&text_color=ffffff&border_color=30363d&hide_border=false&border_radius=10&disable_animations=true
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&rank_icon=github&${{ env.THEME }}
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git commit -m "chore: atualiza cards do perfil" || exit 0
+          git push
