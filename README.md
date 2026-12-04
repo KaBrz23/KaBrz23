@@ -26,27 +26,7 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" valign="middle">
-
-<b>AWS · 8 certifications</b><br/><br/>
-<a href="https://www.credly.com/users/kauefbraz"><img src="./assets/aws-honeycomb.png" width="280" alt="AWS Certified: Solutions Architect Professional, Machine Learning Engineer Associate, Data Engineer Associate, Solutions Architect Associate, Developer Associate, SysOps Administrator Associate, AI Practitioner, Cloud Practitioner"/></a>
-
-</td>
-<td align="center" valign="middle">
-
-<b>AI agents · AWS microcredentials</b><br/><br/>
-<a href="https://www.credly.com/badges/cf06447c-cd05-4c10-820c-41ab6742396a"><img src="https://images.credly.com/images/6f40bf38-1725-40d8-99a2-f6bb1bafec0e/blob" width="90" title="AWS Agentic AI Demonstrated" alt="AWS Agentic AI Demonstrated"/></a>
-<a href="https://www.credly.com/badges/b99848ac-767f-46d4-9ad3-5163d30a8572"><img src="https://images.credly.com/images/d5137ca1-d9a1-4afb-b0da-82711fcb16e9/blob" width="90" title="AWS Securing Agent Identities Demonstrated" alt="AWS Securing Agent Identities Demonstrated"/></a>
-
-<br/><b>Datadog · 2 certifications</b><br/><br/>
-<a href="https://www.credly.com/badges/a179dd2b-2742-42e7-8e29-8fb0cd6bdc33"><img src="https://images.credly.com/images/c953c302-f29b-4f29-a449-f070b800fca0/blob" width="90" title="Datadog Certified: Datadog Fundamentals" alt="Datadog Fundamentals"/></a>
-<a href="https://www.credly.com/badges/91d926c4-a495-4232-9c9c-d2c63d7f414c"><img src="https://images.credly.com/images/28158c58-eb8c-4b0a-8fa1-d6b8306d09be/blob" width="90" title="Datadog Certified: Log Management Fundamentals" alt="Datadog Log Management Fundamentals"/></a>
-
-</td>
-</tr>
-</table>
+<a href="https://www.credly.com/users/kauefbraz"><img src="./assets/certifications.png" width="540" alt="AWS Certified: Solutions Architect Professional, Machine Learning Engineer Associate, Data Engineer Associate, Solutions Architect Associate, Developer Associate, SysOps Administrator Associate, AI Practitioner, Cloud Practitioner. AWS microcredentials: Agentic AI, Securing Agent Identities. Datadog: Fundamentals, Log Management Fundamentals."/></a>
 
 <sub>Verify every badge on <a href="https://www.credly.com/users/kauefbraz">Credly</a></sub>
 
